@@ -1,0 +1,59 @@
+{
+  "name": "docusaurus-plugin-supabird",
+  "version": "0.1.0",
+  "description": "Docusaurus plugin that saves a SupaBird draft for each new blog post after a production build.",
+  "license": "MIT",
+  "author": "SupaBird (https://supabird.io)",
+  "homepage": "https://supabird.io",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Farid18baku/docusaurus-plugin-supabird.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Farid18baku/docusaurus-plugin-supabird/issues"
+  },
+  "keywords": [
+    "docusaurus",
+    "docusaurus-plugin",
+    "supabird",
+    "social-media",
+    "blog",
+    "x",
+    "linkedin"
+  ],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs --dts --clean --target node20 --cjsInterop --splitting",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "peerDependencies": {
+    "@docusaurus/core": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsup": "^9.0.0",
+    "typescript": "~5.9",
+    "vitest": "^5.1.2"
+  }
+}
