@@ -6,7 +6,7 @@ After `docusaurus build` succeeds, it takes the recently published blog posts an
 
 ## Requirements
 
-- A SupaBird account on the **Pro plan or a free trial** (the [API](https://api.supabird.io/v1/docs) needs it).
+- A SupaBird **paid plan or free trial** (the [API](https://api.supabird.io/v1/docs) needs it). SupaBird is a paid app with no free plan.
 - An API key: in SupaBird, **Profile → API & Apps**.
 - Docusaurus 3, Node.js 20 or newer.
 

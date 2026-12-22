@@ -1,7 +1,7 @@
 {
   "name": "docusaurus-plugin-supabird",
-  "version": "0.1.0",
-  "description": "Docusaurus plugin that saves a SupaBird draft for each new blog post after a production build.",
+  "version": "0.1.1",
+  "description": "Docusaurus plugin that saves a SupaBird draft for each new blog post after a production build. Needs a SupaBird paid plan or free trial.",
   "license": "MIT",
   "author": "SupaBird (https://supabird.io)",
   "homepage": "https://supabird.io",

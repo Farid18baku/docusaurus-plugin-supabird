@@ -36,7 +36,7 @@ function explain(status: number, code: string, message: string, data: any): stri
     return `${message || 'The SupaBird API key is not valid.'} Check SUPABIRD_API_KEY (create a key in SupaBird at Profile > API & Apps).`
   }
   if (status === 402) {
-    return `${message || 'This call needs a paid plan.'} The SupaBird API needs a Pro plan or a free trial.`
+    return `${message || 'This call needs a paid plan.'} The SupaBird API needs a SupaBird paid plan or free trial.`
   }
   if (code === 'social_set_required') {
     const names = (Array.isArray(data?.social_sets) ? data.social_sets : [])
